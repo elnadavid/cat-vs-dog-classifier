@@ -1,5 +1,5 @@
 # cat-vs-dog-classifier
-This project is a Convolutional Neural Network (CNN) built and trained in Google Colab to classify images as either a cat 🐱 or a dog 🐶. The model is implemented using TensorFlow/Keras and trained on the Kaggle Dogs vs. Cats dataset.
+This project is a Convolutional Neural Network (CNN) built and trained in Google Colab to classify images as either a cat or a dog. The model is implemented using TensorFlow/Keras and trained on the Kaggle Dogs vs. Cats dataset.
 
 🔹 Features
 
